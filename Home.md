@@ -1,1 +1,1 @@
-Welcome to the quickcards wiki!
+Quickcards Wiki
