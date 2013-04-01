@@ -5,7 +5,7 @@
 
 # Reference
 * [Signalling Theory] (http://en.wikipedia.org/wiki/Signalling_theory)
-* [Signalling (economics)] (http://en.wikipedia.org/wiki/Signalling_(economics) )
+* [Signalling (economics)] (http://en.wikipedia.org/wiki/Signalling_(economics))
 * [Handicap principle] (http://en.wikipedia.org/wiki/Handicap_principle)
 * [Signalling game] (http://en.wikipedia.org/wiki/Signalling_game)
 * [Countersignaling] (http://en.wikipedia.org/wiki/Countersignaling)
