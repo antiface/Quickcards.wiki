@@ -2,7 +2,8 @@
 * Data compression
 * Transformation in general
 * Complexity, Redudancy
-## Reference
+
+# Reference
 * [Signalling Theory] (http://en.wikipedia.org/wiki/Signalling_theory)
 * [Signalling (economics)] (http://en.wikipedia.org/wiki/Signalling_(economics))
 * [Handicap principle] (http://en.wikipedia.org/wiki/Handicap_principle)
